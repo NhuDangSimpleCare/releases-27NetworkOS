@@ -1,0 +1,21 @@
+{
+  "name": "27NetworkOS",
+  "version": "1.0.0",
+  "buildId": "1797067359",
+  "releasedAt": "2026-12-12T09:23:44Z",
+  "notes": "27NetworkOS 1.0.0 (x86_64) — Dual BIOS/UEFI sysupgrade images",
+  "images": {
+    "bios": {
+      "filename": "27NetworkOS-1.0-x86_64-BIOS-sysupgrade.img.gz",
+      "path": "releases/v1.0/27NetworkOS-1.0-x86_64-BIOS-sysupgrade.img.gz",
+      "sizeBytes": 15913169,
+      "sha256": "edf286202e401cc9e60e2deef446a71d9cf0d23a4d5ab92b8849b2abf2598bcb"
+    },
+    "uefi": {
+      "filename": "27NetworkOS-1.0-x86_64-UEFI-sysupgrade.img.gz",
+      "path": "releases/v1.0/27NetworkOS-1.0-x86_64-UEFI-sysupgrade.img.gz",
+      "sizeBytes": 16107324,
+      "sha256": "602b41e28b5d5aaeb2bf5c30288e404feab880eaf063d58ecd0e4eb71b7bce3a"
+    }
+  }
+}
