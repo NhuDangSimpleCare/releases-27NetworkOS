@@ -1,0 +1,21 @@
+{
+  "name": "27NetworkOS",
+  "version": "1.0.0",
+  "buildId": "1797769339",
+  "releasedAt": "2026-12-20T12:23:35Z",
+  "notes": "27NetworkOS 1.0.0 — Tối ưu giao diện quản trị trực quan hơn, cải tiến hiệu ứng tải tối giản, bổ sung kiểm tra cập nhật tự động định kỳ và cập nhật các bản vá bảo mật hệ thống.",
+  "images": {
+    "bios": {
+      "filename": "27NetworkOS-1.0-x86_64-BIOS-sysupgrade.img.gz",
+      "path": "releases/v1.0/27NetworkOS-1.0-x86_64-BIOS-sysupgrade.img.gz",
+      "sizeBytes": 15915046,
+      "sha256": "9b2f7975792d718eb0be99768f3b0a2c0165dd39ea8d2b8a1114451cb7cd008f"
+    },
+    "uefi": {
+      "filename": "27NetworkOS-1.0-x86_64-UEFI-sysupgrade.img.gz",
+      "path": "releases/v1.0/27NetworkOS-1.0-x86_64-UEFI-sysupgrade.img.gz",
+      "sizeBytes": 16110937,
+      "sha256": "665acf4d02c0e7c9570692508a93856b79e6e5627edc2c826604d34442ec2705"
+    }
+  }
+}
