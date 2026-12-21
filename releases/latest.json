@@ -1,21 +1,21 @@
 {
-  "name": "27NetworkOS",
-  "version": "1.0.0",
-  "buildId": "1797769339",
-  "releasedAt": "2026-12-20T12:23:35Z",
-  "notes": "27NetworkOS 1.0.0 — Tối ưu giao diện quản trị trực quan hơn, cải tiến hiệu ứng tải tối giản, bổ sung kiểm tra cập nhật tự động định kỳ và cập nhật các bản vá bảo mật hệ thống.",
-  "images": {
-    "bios": {
-      "filename": "27NetworkOS-1.0-x86_64-BIOS-sysupgrade.img.gz",
-      "path": "releases/v1.0/27NetworkOS-1.0-x86_64-BIOS-sysupgrade.img.gz",
-      "sizeBytes": 15915046,
-      "sha256": "9b2f7975792d718eb0be99768f3b0a2c0165dd39ea8d2b8a1114451cb7cd008f"
-    },
-    "uefi": {
-      "filename": "27NetworkOS-1.0-x86_64-UEFI-sysupgrade.img.gz",
-      "path": "releases/v1.0/27NetworkOS-1.0-x86_64-UEFI-sysupgrade.img.gz",
-      "sizeBytes": 16110937,
-      "sha256": "665acf4d02c0e7c9570692508a93856b79e6e5627edc2c826604d34442ec2705"
-    }
-  }
+    "name":  "27NetworkOS",
+    "version":  "1.0.0",
+    "buildId":  "1797857551",
+    "releasedAt":  "2026-12-21T12:53:52Z",
+    "notes":  "27NetworkOS 1.0.0 — Bổ sung tính năng gửi góp ý \u0026 báo lỗi trực tiếp ngay trên Web UI router (kèm tùy chọn đính kèm thông tin hệ thống ẩn danh).",
+    "images":  {
+                   "bios":  {
+                                "filename":  "27NetworkOS-1.0-x86_64-BIOS-sysupgrade.img.gz",
+                                "path":  "releases/v1.0/27NetworkOS-1.0-x86_64-BIOS-sysupgrade.img.gz",
+                                "sizeBytes":  15920222,
+                                "sha256":  "257dd143218d62960c1c4fa57de638bf69d0d1aa2441ed870c8064ef17d82db7"
+                            },
+                   "uefi":  {
+                                "filename":  "27NetworkOS-1.0-x86_64-UEFI-sysupgrade.img.gz",
+                                "path":  "releases/v1.0/27NetworkOS-1.0-x86_64-UEFI-sysupgrade.img.gz",
+                                "sizeBytes":  16115754,
+                                "sha256":  "a980b33bdccc5c0a9a3c1688a5aedb419bf0512cf86a4ef26abc2284aac1af6b"
+                            }
+               }
 }
