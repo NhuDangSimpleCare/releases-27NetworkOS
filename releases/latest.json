@@ -1,21 +1,21 @@
 {
     "name":  "27NetworkOS",
     "version":  "1.2.0",
-    "buildId":  "1797858449",
-    "releasedAt":  "2026-12-21T13:08:48Z",
-    "notes":  "27NetworkOS 1.2.0 — Tối ưu hiệu năng router x86_64 (TCP BBR, fq_codel, Flow Offloading, irqbalance, packet steering, DNS cache 4096), bổ sung HTTPS Web UI, cảm biến nhiệt độ CPU \u0026 gộp cổng LAN 1-click, driver USB 4G/5G, trang loading khởi động mới và tính năng gửi góp ý trực tiếp.",
+    "buildId":  "1797859198",
+    "releasedAt":  "2026-12-21T13:21:08Z",
+    "notes":  "27NetworkOS 1.2.0 — Tối ưu hiệu năng router x86_64 (TCP BBR, fq_codel, Flow Offloading, irqbalance, packet steering, DNS cache 4096), bổ sung HTTPS Web UI, cảm biến nhiệt độ CPU \u0026 gộp cổng LAN 1-click, driver USB 4G/5G, trang loading khởi động mới, tính năng gửi góp ý và sửa lỗi hiển thị phiên bản sau khi nâng cấp.",
     "images":  {
                    "bios":  {
                                 "filename":  "27NetworkOS-1.2.0-x86_64-BIOS-sysupgrade.img.gz",
                                 "path":  "releases/v1.2.0/27NetworkOS-1.2.0-x86_64-BIOS-sysupgrade.img.gz",
-                                "sizeBytes":  16760782,
-                                "sha256":  "83c084ec90f6d02c993c9bbed97f39341f010b312d96da8000bff6bdcd4b40a5"
+                                "sizeBytes":  16760814,
+                                "sha256":  "7a3d5fe41a8932271250e552372ef7c6513fba2ff82559e58c7be52f2235e010"
                             },
                    "uefi":  {
                                 "filename":  "27NetworkOS-1.2.0-x86_64-UEFI-sysupgrade.img.gz",
                                 "path":  "releases/v1.2.0/27NetworkOS-1.2.0-x86_64-UEFI-sysupgrade.img.gz",
-                                "sizeBytes":  16955136,
-                                "sha256":  "ebdb1e87dc8e2adbebd6f0383d6c39af6478193d6026e705519b7425f6e3099c"
+                                "sizeBytes":  16955146,
+                                "sha256":  "75652d532163c76342020583ea66471555b931ae7c16ee8ffa00a40b5af39c94"
                             }
                }
 }
