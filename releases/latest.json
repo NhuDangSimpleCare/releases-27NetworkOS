@@ -1,21 +1,21 @@
 {
     "name":  "27NetworkOS",
-    "version":  "1.2.0",
-    "buildId":  "1797859198",
-    "releasedAt":  "2026-12-21T13:21:08Z",
-    "notes":  "27NetworkOS 1.2.0 — Tối ưu hiệu năng router x86_64 (TCP BBR, fq_codel, Flow Offloading, irqbalance, packet steering, DNS cache 4096), bổ sung HTTPS Web UI, cảm biến nhiệt độ CPU \u0026 gộp cổng LAN 1-click, driver USB 4G/5G, trang loading khởi động mới, tính năng gửi góp ý và sửa lỗi hiển thị phiên bản sau khi nâng cấp.",
+    "version":  "1.2.1",
+    "buildId":  "1798547489",
+    "releasedAt":  "2026-12-29T12:32:55Z",
+    "notes":  "27NetworkOS 1.2.1 — Làm mới toàn bộ giao diện quản trị LuCI GUI và Web Portal theo phong cách Precision Hardware Workbench (loại bỏ kính mờ, hiệu ứng loang màu \u0026 bóng neon, tối ưu tương phản và khả năng quét nhanh trên cả chế độ Sáng/Tối).",
     "images":  {
                    "bios":  {
-                                "filename":  "27NetworkOS-1.2.0-x86_64-BIOS-sysupgrade.img.gz",
-                                "path":  "releases/v1.2.0/27NetworkOS-1.2.0-x86_64-BIOS-sysupgrade.img.gz",
-                                "sizeBytes":  16760814,
-                                "sha256":  "7a3d5fe41a8932271250e552372ef7c6513fba2ff82559e58c7be52f2235e010"
+                                "filename":  "27NetworkOS-1.2.1-x86_64-BIOS-sysupgrade.img.gz",
+                                "path":  "releases/v1.2.1/27NetworkOS-1.2.1-x86_64-BIOS-sysupgrade.img.gz",
+                                "sizeBytes":  16760668,
+                                "sha256":  "a0b3ded6eabfc3429f754784c066bde09e140d700bcef51bbbab7b4470ce6c99"
                             },
                    "uefi":  {
-                                "filename":  "27NetworkOS-1.2.0-x86_64-UEFI-sysupgrade.img.gz",
-                                "path":  "releases/v1.2.0/27NetworkOS-1.2.0-x86_64-UEFI-sysupgrade.img.gz",
-                                "sizeBytes":  16955146,
-                                "sha256":  "75652d532163c76342020583ea66471555b931ae7c16ee8ffa00a40b5af39c94"
+                                "filename":  "27NetworkOS-1.2.1-x86_64-UEFI-sysupgrade.img.gz",
+                                "path":  "releases/v1.2.1/27NetworkOS-1.2.1-x86_64-UEFI-sysupgrade.img.gz",
+                                "sizeBytes":  16955089,
+                                "sha256":  "b764c2b02b51754100a407f8268f4a59dda8de2d6b355bd2be88974015e9e677"
                             }
                }
 }
